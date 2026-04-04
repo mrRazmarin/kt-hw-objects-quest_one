@@ -1,4 +1,32 @@
-class WallService (
-    val posts: Array<Post>
-){
+import classes.interfaces.IWallService
+
+object WallService: IWallService {
+    private var posts = emptyArray<Post>()
+
+    private var nextId = 1
+
+    override fun clear() {
+        posts = emptyArray()
+        nextId = 1
+    }
+
+    override fun add(post: Post): Post {
+        post.id = nextId++
+        posts += post
+
+        return posts.last()
+    }
+
+    override fun update(post: Post): Boolean {
+        var tempBool = false
+
+        for((index, item) in posts.withIndex()) {
+            if(post.id == item.id){
+                posts[index] = post
+                tempBool = true
+                break
+            }
+        }
+        return tempBool
+    }
 }

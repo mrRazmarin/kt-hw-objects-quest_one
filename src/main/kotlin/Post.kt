@@ -4,7 +4,7 @@ import classes.Likes
 import classes.View
 
 data class Post(
-    val id: Int,
+    var id: Int = 0,
     val ownerId: Int,
     val createdBy: Int,
     val date: Int,
@@ -14,4 +14,5 @@ data class Post(
     val copyright: Copyright,
     val likes: Likes,
     val views: View
-)
+) {
+}
