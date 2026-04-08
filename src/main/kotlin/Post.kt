@@ -15,5 +15,5 @@ data class Post(
     val copyright: Copyright,
     val likes: Likes,
     val views: View?,
-    val attachments: Array<Attachment>
+    val attachments: List<Attachment>
 )
