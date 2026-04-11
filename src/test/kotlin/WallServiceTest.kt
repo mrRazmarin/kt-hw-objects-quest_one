@@ -1,9 +1,9 @@
-import classes.Comments
-import classes.Copyright
-import classes.Likes
-import classes.View
+import classes.*
+import classes.attach.AttachmentAudio
+import classes.attach.AttachmentDocument
+import classes.attach.Audio
+import classes.attach.Document
 import org.junit.After
-
 import org.junit.Test
 import kotlin.test.assertEquals
 
@@ -41,6 +41,60 @@ class WallServiceTest {
                 ),
                 views = View(
                     count = 1000
+                ),
+                attachments = listOf(
+                    AttachmentAudio("audio", Audio(
+                        id = 456789012,
+                        ownerId = 123456,
+                        artist = "Imagine Dragons",
+                        title = "Believer",
+                        duration = 204,
+                        url = "https://cs1-50v4.vkuseraudio.net/something.mp3",
+                        lyricsId = 9876543,
+                        albumId = 55,
+                        genreId = 18,
+                        date = 1672531200,
+                        noSearch = false,
+                        isHq = true
+                    )),
+                    AttachmentDocument(type = "document", Document(
+                        id = 987123456,
+                        ownerId = 123456,
+                        title = "Project_Specifications_v2.pdf",
+                        size = 2048576,
+                        ext = "pdf",
+                        url = "https://vk.com/doc123456_987123456",
+                        date = 1677648000,
+                        type = 1,
+                        preview = Preview(
+                            photo = Photo(
+                                sizes = 604
+                            ),
+                            graffiti = Graffiti(
+                                src = "https://vk.com/graffiti/test.png",
+                                width = 400,
+                                height = 300
+                            ),
+                            audioMessage = AudioMessage(
+                                duration = 15,
+                                waveform = arrayOf(
+                                    10,
+                                    25,
+                                    40,
+                                    35,
+                                    20,
+                                    5,
+                                    15,
+                                    30,
+                                    45,
+                                    20,
+                                    5
+                                ),
+                                linkOgg = "https://vk.com/voice/msg.ogg",
+                                linkMp3 = "https://vk.com/voice/msg.mp3"
+                            )
+                        )
+                    ))
                 )
             )
         )
@@ -74,6 +128,60 @@ class WallServiceTest {
                 ),
                 views = View(
                     count = 10000
+                ),
+                attachments = listOf(
+                    AttachmentAudio("audio", Audio(
+                        id = 456789012,
+                        ownerId = 123456,
+                        artist = "Imagine Dragons",
+                        title = "Believer",
+                        duration = 204,
+                        url = "https://cs1-50v4.vkuseraudio.net/something.mp3",
+                        lyricsId = 9876543,
+                        albumId = 55,
+                        genreId = 18,
+                        date = 1672531200,
+                        noSearch = false,
+                        isHq = true
+                    )),
+                    AttachmentDocument(type = "document", Document(
+                        id = 987123456,
+                        ownerId = 123456,
+                        title = "Project_Specifications_v2.pdf",
+                        size = 2048576,
+                        ext = "pdf",
+                        url = "https://vk.com/doc123456_987123456",
+                        date = 1677648000,
+                        type = 1,
+                        preview = Preview(
+                            photo = Photo(
+                                sizes = 604
+                            ),
+                            graffiti = Graffiti(
+                                src = "https://vk.com/graffiti/test.png",
+                                width = 400,
+                                height = 300
+                            ),
+                            audioMessage = AudioMessage(
+                                duration = 15,
+                                waveform = arrayOf(
+                                    10,
+                                    25,
+                                    40,
+                                    35,
+                                    20,
+                                    5,
+                                    15,
+                                    30,
+                                    45,
+                                    20,
+                                    5
+                                ),
+                                linkOgg = "https://vk.com/voice/msg.ogg",
+                                linkMp3 = "https://vk.com/voice/msg.mp3"
+                            )
+                        )
+                    ))
                 )
             )
         )
@@ -113,6 +221,60 @@ class WallServiceTest {
                 ),
                 views = View(
                     count = 1000
+                ),
+                attachments = listOf(
+                    AttachmentAudio("audio", Audio(
+                        id = 456789012,
+                        ownerId = 123456,
+                        artist = "Imagine Dragons",
+                        title = "Believer",
+                        duration = 204,
+                        url = "https://cs1-50v4.vkuseraudio.net/something.mp3",
+                        lyricsId = 9876543,
+                        albumId = 55,
+                        genreId = 18,
+                        date = 1672531200,
+                        noSearch = false,
+                        isHq = true
+                    )),
+                    AttachmentDocument(type = "document", Document(
+                        id = 987123456,
+                        ownerId = 123456,
+                        title = "Project_Specifications_v2.pdf",
+                        size = 2048576,
+                        ext = "pdf",
+                        url = "https://vk.com/doc123456_987123456",
+                        date = 1677648000,
+                        type = 1,
+                        preview = Preview(
+                            photo = Photo(
+                                sizes = 604
+                            ),
+                            graffiti = Graffiti(
+                                src = "https://vk.com/graffiti/test.png",
+                                width = 400,
+                                height = 300
+                            ),
+                            audioMessage = AudioMessage(
+                                duration = 15,
+                                waveform = arrayOf(
+                                    10,
+                                    25,
+                                    40,
+                                    35,
+                                    20,
+                                    5,
+                                    15,
+                                    30,
+                                    45,
+                                    20,
+                                    5
+                                ),
+                                linkOgg = "https://vk.com/voice/msg.ogg",
+                                linkMp3 = "https://vk.com/voice/msg.mp3"
+                            )
+                        )
+                    ))
                 )
             )
         )
@@ -145,6 +307,60 @@ class WallServiceTest {
             ),
             views = View(
                 count = 100_000
+            ),
+            attachments = listOf(
+                AttachmentAudio("audio", Audio(
+                    id = 456789012,
+                    ownerId = 123456,
+                    artist = "Imagine Dragons",
+                    title = "Believer",
+                    duration = 204,
+                    url = "https://cs1-50v4.vkuseraudio.net/something.mp3",
+                    lyricsId = 9876543,
+                    albumId = 55,
+                    genreId = 18,
+                    date = 1672531200,
+                    noSearch = false,
+                    isHq = true
+                )),
+                AttachmentDocument(type = "document", Document(
+                    id = 987123456,
+                    ownerId = 123456,
+                    title = "Project_Specifications_v2.pdf",
+                    size = 2048576,
+                    ext = "pdf",
+                    url = "https://vk.com/doc123456_987123456",
+                    date = 1677648000,
+                    type = 1,
+                    preview = Preview(
+                        photo = Photo(
+                            sizes = 604
+                        ),
+                        graffiti = Graffiti(
+                            src = "https://vk.com/graffiti/test.png",
+                            width = 400,
+                            height = 300
+                        ),
+                        audioMessage = AudioMessage(
+                            duration = 15,
+                            waveform = arrayOf(
+                                10,
+                                25,
+                                40,
+                                35,
+                                20,
+                                5,
+                                15,
+                                30,
+                                45,
+                                20,
+                                5
+                            ),
+                            linkOgg = "https://vk.com/voice/msg.ogg",
+                            linkMp3 = "https://vk.com/voice/msg.mp3"
+                        )
+                    )
+                ))
             )
         )
 
@@ -184,6 +400,60 @@ class WallServiceTest {
                 ),
                 views = View(
                     count = 1000
+                ),
+                attachments = listOf(
+                    AttachmentAudio("audio", Audio(
+                        id = 456789012,
+                        ownerId = 123456,
+                        artist = "Imagine Dragons",
+                        title = "Believer",
+                        duration = 204,
+                        url = "https://cs1-50v4.vkuseraudio.net/something.mp3",
+                        lyricsId = 9876543,
+                        albumId = 55,
+                        genreId = 18,
+                        date = 1672531200,
+                        noSearch = false,
+                        isHq = true
+                    )),
+                    AttachmentDocument(type = "document", Document(
+                        id = 987123456,
+                        ownerId = 123456,
+                        title = "Project_Specifications_v2.pdf",
+                        size = 2048576,
+                        ext = "pdf",
+                        url = "https://vk.com/doc123456_987123456",
+                        date = 1677648000,
+                        type = 1,
+                        preview = Preview(
+                            photo = Photo(
+                                sizes = 604
+                            ),
+                            graffiti = Graffiti(
+                                src = "https://vk.com/graffiti/test.png",
+                                width = 400,
+                                height = 300
+                            ),
+                            audioMessage = AudioMessage(
+                                duration = 15,
+                                waveform = arrayOf(
+                                    10,
+                                    25,
+                                    40,
+                                    35,
+                                    20,
+                                    5,
+                                    15,
+                                    30,
+                                    45,
+                                    20,
+                                    5
+                                ),
+                                linkOgg = "https://vk.com/voice/msg.ogg",
+                                linkMp3 = "https://vk.com/voice/msg.mp3"
+                            )
+                        )
+                    ))
                 )
             )
         )
@@ -216,6 +486,60 @@ class WallServiceTest {
             ),
             views = View(
                 count = 100_000
+            ),
+            attachments = listOf(
+                AttachmentAudio("audio", Audio(
+                    id = 456789012,
+                    ownerId = 123456,
+                    artist = "Imagine Dragons",
+                    title = "Believer",
+                    duration = 204,
+                    url = "https://cs1-50v4.vkuseraudio.net/something.mp3",
+                    lyricsId = 9876543,
+                    albumId = 55,
+                    genreId = 18,
+                    date = 1672531200,
+                    noSearch = false,
+                    isHq = true
+                )),
+                AttachmentDocument(type = "document", Document(
+                    id = 987123456,
+                    ownerId = 123456,
+                    title = "Project_Specifications_v2.pdf",
+                    size = 2048576,
+                    ext = "pdf",
+                    url = "https://vk.com/doc123456_987123456",
+                    date = 1677648000,
+                    type = 1,
+                    preview = Preview(
+                        photo = Photo(
+                            sizes = 604
+                        ),
+                        graffiti = Graffiti(
+                            src = "https://vk.com/graffiti/test.png",
+                            width = 400,
+                            height = 300
+                        ),
+                        audioMessage = AudioMessage(
+                            duration = 15,
+                            waveform = arrayOf(
+                                10,
+                                25,
+                                40,
+                                35,
+                                20,
+                                5,
+                                15,
+                                30,
+                                45,
+                                20,
+                                5
+                            ),
+                            linkOgg = "https://vk.com/voice/msg.ogg",
+                            linkMp3 = "https://vk.com/voice/msg.mp3"
+                        )
+                    )
+                ))
             )
         )
 

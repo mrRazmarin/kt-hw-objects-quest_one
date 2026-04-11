@@ -2,6 +2,7 @@ import classes.Comments
 import classes.Copyright
 import classes.Likes
 import classes.View
+import classes.interfaces.Attachment
 
 data class Post(
     var id: Int = 0,
@@ -10,9 +11,9 @@ data class Post(
     val date: Int,
     val text: String,
     val replyOwnerId: Int,
-    val comments: Comments,
+    val comments: Comments?,
     val copyright: Copyright,
     val likes: Likes,
-    val views: View
-) {
-}
+    val views: View?,
+    val attachments: List<Attachment>
+)
