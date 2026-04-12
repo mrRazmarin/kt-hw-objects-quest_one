@@ -1,7 +1,11 @@
+import classes.Comment
+import classes.exception.PostNotFoundException
 import classes.interfaces.IWallService
 
 object WallService: IWallService {
     private var posts = emptyArray<Post>()
+
+    private var comments = emptyArray<Comment>()
 
     private var nextId = 1
 
@@ -28,5 +32,13 @@ object WallService: IWallService {
             }
         }
         return tempBool
+    }
+
+    override fun createComment(postId: Int, comment: Comment): Comment {
+        if (posts.none {it.id == postId}){
+            throw PostNotFoundException(message = "Post not found with id = $postId")
+        }
+        comments += comment
+        return comment
     }
 }
