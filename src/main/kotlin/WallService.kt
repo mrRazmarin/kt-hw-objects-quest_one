@@ -11,6 +11,7 @@ object WallService: IWallService {
 
     override fun clear() {
         posts = emptyArray()
+        comments = emptyArray()
         nextId = 1
     }
 

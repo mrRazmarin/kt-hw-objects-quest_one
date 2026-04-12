@@ -13,6 +13,4 @@ class Comment(
     val attachments: List<Attachment>,
     val parentsStack: List<Int>,
     val thread: ThreadQ
-){
-
-}
+)
